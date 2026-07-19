@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opus Town — Marketplace</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+<meta name="description" content="Opus Town — create together, own together, sell together.">
+<meta name="theme-color" content="#3E6FC9">
+<meta name="author" content="Opus Town">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Opus Town">
+<meta property="og:title" content="Opus Town — Create together. Own together. Sell together.">
+<meta property="og:description" content="Opus Town — create together, own together, sell together.">
+<meta property="og:image" content="assets/images/hq/theghastlyridetotamantrum.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Opus Town">
+<meta name="twitter:description" content="Opus Town — create together, own together, sell together.">
+<meta name="twitter:image" content="assets/images/hq/theghastlyridetotamantrum.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/opustown-ui.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+<body>
+
+<!-- ═══ HEADER — one clean row ═══ -->
+<header class="top">
+  <span class="mark">
+    <a class="mark-logo" href="marketplace.html"><img fetchpriority="high" decoding="async" class="pin-img" src="assets/images/favicon.png" alt="Opus Town"><b>Opus Town</b></a>
+    <a class="chip" href="market-place.html" title="Go to the Market Place">Marketplace</a>
+  </span>
+  <nav>
+    <button id="catbtn">Browse <span style="font-size:9px">▾</span><span class="dd" id="dd"></span></button>
+    <a class="here" href="marketplace.html">Home</a>
+    <a href="collaborate.html">Collaborate</a>
+    <a href="all-works.html">All works</a>
+    <a href="emarket.html">E-Market</a>
+    <a href="preview.html">Preview</a>
+    <a href="about.html">About</a>
+    <a href="feed.html">Activity</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="top-right">
+    <form class="search" action="all-works.html" method="get" role="search">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#9B9FA8" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input name="q" value="" placeholder="Search works or houses" aria-label="Search works">
+    </form>
+    <a class="ghost" href="login-ui.html">Sign in</a>
+    <a class="cta" href="early-access.html">Collaboration platform</a>
+    <button class="burger" id="burger" aria-label="Open menu"><i></i><i></i><i></i></button>
+    <a class="cart" href="cart.html">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3A404B" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h2.6l2.3 12h11.4l2-8H6"/></svg>
+      <b>0</b>
+    </a>
+  </div>
+</header>
+
+<div class="mnav" id="mnav">
+  <form class="msearch" action="all-works.html" method="get" role="search">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#9B9FA8" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input name="q" value="" placeholder="Search works or houses" aria-label="Search works">
+  </form>
+  <a href="marketplace.html">Home</a><a href="collaborate.html">Collaborate</a><a href="all-works.html">All works</a><a href="market-place.html">Market Place</a><a href="emarket.html">E-Market</a><a href="preview.html">Preview</a><a href="about.html">About</a><a href="feed.html">Activity</a><a href="contact.html">Contact</a>
+  <h5>Categories</h5>
+  <div class="mcats" id="mcats"></div>
+  <div class="macts">
+    <a class="btn btn-o" href="login-ui.html">Sign in</a>
+    <a class="btn btn-g" href="early-access.html">Collaboration platform</a>
+  </div>
+</div>
+
+
+<!-- ═══ MARKETPLACE HOME ═══ -->
+<div class="page">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <span class="eyebrow g">Joint copyright works · Hayward, CA</span>
+      <h2 class="h1" style="margin-top:14px">Create together.<br>Own together.<br>Sell together.</h2>
+      <span class="brandline"><i></i><i></i><i></i><i></i></span>
+      <p class="lead">Opus Town is a marketplace for jointly-authored works. Every piece is sold with its authorship — and its revenue split — on record.</p>
+      <div style="display:flex;gap:12px;margin-top:26px">
+        <a class="btn btn-g" href="all-works.html">Browse works</a>
+        <a class="btn btn-o" href="emarket.html">Explore the houses</a>
+      </div>
+      <div class="stats">
+        <div><b>17</b><s>Registered works</s></div>
+        <div><b>5</b><s>Creator houses</s></div>
+        <div><b>$4,280</b><s>Raised for causes</s></div>
+      </div>
+    </div>
+    <a class="card click" href="work-detail-16.html">
+      <div class="art f-ox" style="aspect-ratio:16/11">
+        <span class="tag">Featured · Subscription</span>
+        <img loading="lazy" decoding="async" src="assets/images/hq/theghastlyridetotamantrum.png" alt="The Ghastly Ride to Tamantrum">
+        <span class="peek">View work →</span>
+      </div>
+      <div class="card-b" style="padding:17px 19px 19px">
+        <h4 style="font-size:16px">The Ghastly Ride to Tamantrum</h4>
+        <div class="row"><span class="price">$1.25<small> /mo</small></span><span class="no">№ 0017 · 4 authors</span></div>
+        <div class="owners">
+          <div class="split"><i style="width:40%;background:var(--p-red)"></i><i style="width:25%;background:var(--p-gold)"></i><i style="width:20%;background:var(--p-green)"></i><i style="width:15%;background:var(--p-blue)"></i></div>
+          <div class="faces"><span style="background:var(--p-red)">TM</span><span style="background:#C7A032">MS</span><span style="background:var(--p-green)">JU</span><span style="background:var(--p-blue)">NK</span></div>
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <div class="sec reveal">
+    <div class="sec-head"><div><span class="eyebrow">How it works</span><div class="h2" style="margin-top:8px">From first sketch to first sale</div></div></div>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h4>Create on the platform</h4><p>Write, draw and compose with your collaborators in one shared workspace.</p></div>
+      <div class="step"><span class="n">02</span><h4>Register the split</h4><p>Agree who owns what. The work gets a № and a permanent authorship record.</p></div>
+      <div class="step"><span class="n">03</span><h4>Sell in the marketplace</h4><p>List it under your house. Every sale pays each author their share, automatically.</p></div>
+    </div>
+  </div>
+
+  <!-- HOUSES -->
+  <div class="sec reveal">
+    <div class="sec-head"><div><span class="eyebrow">The houses</span><div class="h2" style="margin-top:8px">Five circles of creators</div></div><a class="link" href="emarket.html">All houses</a></div>
+    <div class="houses">
+    <a class="house" href="shop-g.html"><span class="em"><img loading="lazy" decoding="async" src="assets/images/hq/minseo'se-market.png" alt="Minseo&#x27;s e-market"></span><div class="hb"><h4>Minseo&#x27;s e-market</h4><s>3 works · Donation</s><div class="split" style="margin-top:12px"><i style="width:40.0%;background:var(--p-blue)"></i><i style="width:36.7%;background:var(--p-green)"></i><i style="width:23.3%;background:var(--p-gold)"></i></div></div></a>
+    <a class="house" href="shop-n.html"><span class="em"><img loading="lazy" decoding="async" src="assets/images/hq/juha'se-market.png" alt="Juha&#x27;s e-market"></span><div class="hb"><h4>Juha&#x27;s e-market</h4><s>6 works · Donation</s><div class="split" style="margin-top:12px"><i style="width:39.2%;background:var(--p-gold)"></i><i style="width:23.3%;background:var(--p-green)"></i><i style="width:22.5%;background:var(--p-red)"></i><i style="width:15.0%;background:var(--p-blue)"></i></div></div></a>
+    <a class="house" href="shop-b.html"><span class="em"><img loading="lazy" decoding="async" src="assets/images/hq/nayeonkohmarket.png" alt="Nayeon Koh Market"></span><div class="hb"><h4>Nayeon Koh Market</h4><s>1 work · Donation</s><div class="split" style="margin-top:12px"><i style="width:45.0%;background:var(--p-green)"></i><i style="width:30.0%;background:var(--p-gold)"></i><i style="width:25.0%;background:var(--p-red)"></i></div></div></a>
+    <a class="house" href="shop-rc.html"><span class="em"><img loading="lazy" decoding="async" src="assets/images/hq/tmgcreation.png" alt="TMG Creation"></span><div class="hb"><h4>TMG Creation</h4><s>1 work · Subscription</s><div class="split" style="margin-top:12px"><i style="width:40.0%;background:var(--p-red)"></i><i style="width:25.0%;background:var(--p-gold)"></i><i style="width:20.0%;background:var(--p-green)"></i><i style="width:15.0%;background:var(--p-blue)"></i></div></div></a>
+    <a class="house" href="shop-tm.html"><span class="em"><img loading="lazy" decoding="async" src="assets/images/hq/tmg.png" alt="TMG"></span><div class="hb"><h4>TMG</h4><s>6 works · Donation · Pictures</s><div class="split" style="margin-top:12px"><i style="width:43.3%;background:var(--p-gold)"></i><i style="width:25.0%;background:var(--p-green)"></i><i style="width:24.2%;background:var(--p-blue)"></i><i style="width:7.5%;background:var(--p-red)"></i></div></div></a>
+    </div>
+  </div>
+
+  <!-- NEWLY REGISTERED -->
+  <div class="sec reveal">
+    <div class="sec-head"><div><span class="eyebrow">Fresh from the ledger</span><div class="h2" style="margin-top:8px">Newly registered</div></div><a class="link" href="all-works.html">View all 17</a></div>
+    <div class="grid" id="grid-home">
+      <a class="card click" href="work-detail-16.html"><div class="art"><span class="tag">Subscription</span><img loading="lazy" src="assets/images/hq/theghastlyridetotamantrum.png" alt="The Ghastly Ride to Tamantrum"><span class="peek">View work →</span></div><div class="card-b"><h4>The Ghastly Ride to Tamantrum</h4><p class="desc">A haunting graphic-novel series, built in the open.</p><div class="row"><span class="price">$1.25<small> /mo</small></span><span class="no">№ 0017</span></div><div class="owners"><div class="split"><i style="width:40%;background:var(--p-red)"></i><i style="width:25%;background:var(--p-gold)"></i><i style="width:20%;background:var(--p-green)"></i><i style="width:15%;background:var(--p-blue)"></i></div><div class="faces"><span style="background:var(--p-red)">TM</span><span style="background:var(--p-gold);color:var(--char-deep)">MS</span><span style="background:var(--p-green)">JU</span><span style="background:var(--p-blue)">NK</span></div></div></div></a><a class="card click" href="work-detail-5.html"><div class="art"><span class="tag">Donation</span><img loading="lazy" src="assets/images/hq/green-musical-hippo-1.png" alt="Green Musical Hippo 1"><span class="peek">View work →</span></div><div class="card-b"><h4>Green Musical Hippo 1</h4><p class="desc">A recycled-tin hippo that hums.</p><div class="row"><span class="price">$25.00</span><span class="no">№ 0006</span></div><div class="owners"><div class="split"><i style="width:40%;background:var(--p-gold)"></i><i style="width:25%;background:var(--p-green)"></i><i style="width:20%;background:var(--p-blue)"></i><i style="width:15%;background:var(--p-red)"></i></div><div class="faces"><span style="background:var(--p-gold);color:var(--char-deep)">MS</span><span style="background:var(--p-green)">JU</span><span style="background:var(--p-blue)">NK</span><span style="background:var(--p-red)">TM</span></div></div></div></a><a class="card click" href="work-detail-15.html"><div class="art"><span class="tag">Pictures</span><img loading="lazy" src="assets/images/hq/OurMusicCamp.png" alt="Our Music Camp"><span class="peek">View work →</span></div><div class="card-b"><h4>Our Music Camp</h4><p class="desc">A portrait of the camp that started it all.</p><div class="row"><span class="price">$54.99</span><span class="no">№ 0016</span></div><div class="owners"><div class="split"><i style="width:30%;background:var(--p-gold)"></i><i style="width:30%;background:var(--p-green)"></i><i style="width:25%;background:var(--p-blue)"></i><i style="width:15%;background:var(--p-red)"></i></div><div class="faces"><span style="background:var(--p-gold);color:var(--char-deep)">MS</span><span style="background:var(--p-green)">JU</span><span style="background:var(--p-blue)">NK</span><span style="background:var(--p-red)">TM</span></div></div></div></a><a class="card click" href="work-detail-7.html"><div class="art"><span class="tag">Donation</span><img loading="lazy" src="assets/images/hq/IronManCanCrusher1.png" alt="Iron Man Can Crusher 1"><span class="peek">View work →</span></div><div class="card-b"><h4>Iron Man Can Crusher 1</h4><p class="desc">A tin-can hero with a mission.</p><div class="row"><span class="price">$25.00</span><span class="no">№ 0008</span></div><div class="owners"><div class="split"><i style="width:65%;background:var(--p-red)"></i><i style="width:35%;background:var(--p-gold)"></i></div><div class="faces"><span style="background:var(--p-red)">TM</span><span style="background:var(--p-gold);color:var(--char-deep)">MS</span></div></div></div></a>
+    </div>
+  </div>
+
+  <!-- EARLY ADOPTER BAND -->
+  <div class="sec reveal">
+    <div class="band">
+      <div><h3>Be one of the first 500 inside.</h3><p>Early adopters get the collaboration platform before everyone else.</p></div>
+      <div class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span class="n">169 <s>/ 500</s></span><small>seats claimed</small><div style="display:flex;gap:10px;margin-top:6px"><a class="btn btn-ol" href="collaborate.html">See the board</a><a class="btn btn-g" href="early-access.html">Claim a seat</a></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ FOOTER ═══ -->
+<div class="footwrap">
+  <footer class="foot">
+    <div><span class="mark">
+    <a class="mark-logo" href="marketplace.html"><img fetchpriority="high" decoding="async" class="pin-img" src="assets/images/favicon.png" alt="Opus Town"><b>Opus Town</b></a>
+    <a class="chip" href="market-place.html" title="Go to the Market Place">Marketplace</a>
+  </span>
+      <p style="margin-top:14px">A marketplace for works with more than one author.<br>Hayward, California.</p></div>
+    <div><h6>Marketplace</h6><a href="marketplace.html">Home</a><a href="all-works.html">All works</a><a href="market-place.html">Market Place</a><a href="emarket.html">E-Market</a><a href="category.html?cat=donation">Categories</a><a href="preview.html">Free previews</a><a href="cart.html">Shopping cart</a></div>
+    <div><h6>Collaborate</h6><a href="collaborate.html">Collaboration board</a><a href="feed.html">Activity</a><a href="about.html">How it works</a><a href="early-access.html">Request access</a></div>
+    <div><h6>Account</h6><a href="login-ui.html">Login</a><a href="org-signup.html">Register</a><a href="vendor-login.html">Vendor login</a><a href="vendor-dashboard.html">Vendor dashboard</a><a href="contact.html">Contact us</a></div>
+    <div><h6>Newsletter</h6><p>Discover. Buy. Create. One letter a week — new works and new houses, nothing else.</p>
+      <div class="sub-in"><input placeholder="Your email address"><button onclick="if(this.previousElementSibling.value){this.textContent='Subscribed ✓';this.previousElementSibling.disabled=true}return false">Sign up</button></div></div>
+  </footer>
+  <div class="rule">
+    <span class="lg">© Opustown 2026 · All rights reserved<a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="faq.html">FAQ</a></span>
+    <span>Visa · Mastercard · PayPal · Amex · Maestro</span>
+    <span class="social">
+      <a href="#" aria-label="Opus Town on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.5 8.6L23 22h-6.8l-5-6.6L5.4 22H2.3l8-9.2L1.4 2h7l4.4 5.9L18.9 2Zm-1.2 18h1.9L7.1 3.9H5.1L17.7 20Z"/></svg></a>
+      <a href="#" aria-label="Opus Town on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="Opus Town on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 22v-8h2.6l.4-3H13V9.1c0-.9.3-1.5 1.6-1.5H16V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.1V11H7v3h2.5v8H13Z"/></svg></a>
+    </span>
+  </div>
+</div>
+
+<script>
+/* shared scroll-reveal — fades in any .reveal element as it enters the viewport */
+(function(){
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.1,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal:not(.in)').forEach(function(el){io.observe(el);});
+})();
+</script>
+
+
+<script>
+const CATS={donation:['Donation',15],subscription:['Subscription',1],pictures:['Pictures',1],bidding:['Bidding',0],ebooks:['E-books',0],music:['Music',0],videos:['Videos',0]};
+const ddHtml=Object.entries(CATS).map(([k,[n,c]])=>`<a href="category.html?cat=${k}">${n} <em>${c}</em></a>`).join('');
+document.getElementById('dd').innerHTML=ddHtml;document.getElementById('mcats').innerHTML=ddHtml;
+const dd=document.getElementById('dd');
+document.getElementById('catbtn').onclick=e=>{e.stopPropagation();dd.classList.toggle('open')};
+document.addEventListener('click',()=>dd.classList.remove('open'));
+const burger=document.getElementById('burger'),mnav=document.getElementById('mnav');
+burger.onclick=e=>{e.stopPropagation();mnav.classList.toggle('open');burger.classList.toggle('open')};
+</script>
+<script>
+/* static preview: forms have no server, so explain instead of 404 */
+document.addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var f = ev.target, n = f.querySelector('.preview-note');
+  if(!n){
+    n = document.createElement('p');
+    n.className = 'preview-note';
+    n.style.cssText = 'margin:14px 0 0;padding:12px 14px;border-radius:10px;'+
+      'background:#E9F0FB;border:1px solid #CFE0F7;color:#2D55A5;'+
+      'font-size:13px;line-height:1.5';
+    n.textContent = 'This is a design preview — forms are not connected. '+
+      'On the live site this would submit normally.';
+    f.appendChild(n);
+  }
+  n.scrollIntoView({behavior:'smooth', block:'nearest'});
+}, true);
+</script>
+</body>
+</html>

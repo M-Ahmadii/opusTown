@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opus Town — Categories</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+<meta name="description" content="Opus Town — create together, own together, sell together.">
+<meta name="theme-color" content="#3E6FC9">
+<meta name="author" content="Opus Town">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Opus Town">
+<meta property="og:title" content="Opus Town — Create together. Own together. Sell together.">
+<meta property="og:description" content="Opus Town — create together, own together, sell together.">
+<meta property="og:image" content="assets/images/hq/theghastlyridetotamantrum.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Opus Town">
+<meta name="twitter:description" content="Opus Town — create together, own together, sell together.">
+<meta name="twitter:image" content="assets/images/hq/theghastlyridetotamantrum.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/opustown-ui.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+<body>
+
+<header class="top">
+  <span class="mark">
+    <a class="mark-logo" href="marketplace.html"><img fetchpriority="high" decoding="async" class="pin-img" src="assets/images/favicon.png" alt="Opus Town"><b>Opus Town</b></a>
+    <a class="chip" href="market-place.html" title="Go to the Market Place">Marketplace</a>
+  </span>
+  <nav>
+    <button id="catbtn">Browse <span style="font-size:9px">▾</span><span class="dd" id="dd"></span></button>
+    <a href="marketplace.html">Home</a>
+    <a href="collaborate.html">Collaborate</a>
+    <a href="all-works.html">All works</a>
+    <a href="emarket.html">E-Market</a>
+    <a href="preview.html">Preview</a>
+    <a href="about.html">About</a>
+    <a href="feed.html">Activity</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="top-right">
+    <form class="search" action="all-works.html" method="get" role="search">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#9B9FA8" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input name="q" value="" placeholder="Search works or houses" aria-label="Search works">
+    </form>
+    <a class="ghost" href="login-ui.html">Sign in</a>
+    <a class="cta" href="early-access.html">Collaboration platform</a>
+    <button class="burger" id="burger" aria-label="Open menu"><i></i><i></i><i></i></button>
+    <a class="cart" href="cart.html">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3A404B" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h2.6l2.3 12h11.4l2-8H6"/></svg>
+      <b>0</b>
+    </a>
+  </div>
+</header>
+
+<div class="mnav" id="mnav">
+  <form class="msearch" action="all-works.html" method="get" role="search">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#9B9FA8" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input name="q" value="" placeholder="Search works or houses" aria-label="Search works">
+  </form>
+  <a href="marketplace.html">Home</a><a href="collaborate.html">Collaborate</a><a href="all-works.html">All works</a><a href="market-place.html">Market Place</a><a href="emarket.html">E-Market</a><a href="preview.html">Preview</a><a href="about.html">About</a><a href="feed.html">Activity</a><a href="contact.html">Contact</a>
+  <h5>Categories</h5>
+  <div class="mcats" id="mcats"></div>
+  <div class="macts">
+    <a class="btn btn-o" href="login-ui.html">Sign in</a>
+    <a class="btn btn-g" href="early-access.html">Collaboration platform</a>
+  </div>
+</div>
+
+
+<div class="page">
+  <div class="crumbs"><a href="marketplace.html">Home</a><i>/</i><a href="emarket.html">E-Market</a><i>/</i><b id="cat-crumb">Donation</b></div>
+  <div class="split-page">
+    <aside class="side" id="cat-side"></aside>
+    <div>
+      <div class="sec-head" style="margin-bottom:20px">
+        <div><div class="h2" style="font-size:28px" id="cat-title">Donation</div><p class="sub" id="cat-sub"></p></div>
+      </div>
+      <div id="cat-body"></div>
+    </div>
+  </div>
+</div>
+
+<div class="footwrap">
+  <footer class="foot">
+    <div><span class="mark">
+    <a class="mark-logo" href="marketplace.html"><img fetchpriority="high" decoding="async" class="pin-img" src="assets/images/favicon.png" alt="Opus Town"><b>Opus Town</b></a>
+    <a class="chip" href="market-place.html" title="Go to the Market Place">Marketplace</a>
+  </span>
+      <p style="margin-top:14px">A marketplace for works with more than one author.<br>Hayward, California.</p></div>
+    <div><h6>Marketplace</h6><a href="marketplace.html">Home</a><a href="all-works.html">All works</a><a href="market-place.html">Market Place</a><a href="emarket.html">E-Market</a><a href="category.html?cat=donation">Categories</a><a href="preview.html">Free previews</a><a href="cart.html">Shopping cart</a></div>
+    <div><h6>Collaborate</h6><a href="collaborate.html">Collaboration board</a><a href="feed.html">Activity</a><a href="about.html">How it works</a><a href="early-access.html">Request access</a></div>
+    <div><h6>Account</h6><a href="login-ui.html">Login</a><a href="org-signup.html">Register</a><a href="vendor-login.html">Vendor login</a><a href="vendor-dashboard.html">Vendor dashboard</a><a href="contact.html">Contact us</a></div>
+    <div><h6>Newsletter</h6><p>Discover. Buy. Create. One letter a week — new works and new houses, nothing else.</p>
+      <div class="sub-in"><input placeholder="Your email address"><button onclick="if(this.previousElementSibling.value){this.textContent='Subscribed ✓';this.previousElementSibling.disabled=true}return false">Sign up</button></div></div>
+  </footer>
+  <div class="rule">
+    <span class="lg">© Opustown 2026 · All rights reserved<a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="faq.html">FAQ</a></span>
+    <span>Visa · Mastercard · PayPal · Amex · Maestro</span>
+    <span class="social">
+      <a href="#" aria-label="Opus Town on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.5 8.6L23 22h-6.8l-5-6.6L5.4 22H2.3l8-9.2L1.4 2h7l4.4 5.9L18.9 2Zm-1.2 18h1.9L7.1 3.9H5.1L17.7 20Z"/></svg></a>
+      <a href="#" aria-label="Opus Town on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="Opus Town on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 22v-8h2.6l.4-3H13V9.1c0-.9.3-1.5 1.6-1.5H16V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.1V11H7v3h2.5v8H13Z"/></svg></a>
+    </span>
+  </div>
+</div>
+
+<script>
+/* shared scroll-reveal — fades in any .reveal element as it enters the viewport */
+(function(){
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.1,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal:not(.in)').forEach(function(el){io.observe(el);});
+})();
+</script>
+
+
+<script>
+const W = [{"i": 0, "t": "2025 Whistle Summer Camp \u2014 Lesson 1", "price": "$24.99", "cat": "donation", "img": "whistle-summer-camp-1.png", "mo": false, "split": [["g", 50], ["n", 30], ["b", 20]], "desc": "Lesson one of the tin-whistle summer camp."}, {"i": 1, "t": "2025 Whistle Summer Camp \u2014 Lesson 2", "price": "$24.99", "cat": "donation", "img": "whistle-summer-camp-2.png", "mo": false, "split": [["g", 45], ["n", 35], ["b", 20]], "desc": "The camp's second lesson \u2014 first tunes."}, {"i": 2, "t": "2025 Whistle Summer Camp \u2014 Lesson 3", "price": "$24.99", "cat": "donation", "img": "2025-whistle-summer-camp-lesson-3.png", "mo": false, "split": [["g", 60], ["b", 40]], "desc": "Lesson three \u2014 playing together."}, {"i": 3, "t": "Fun Tin Whistle Summer Camp", "price": "$24.99", "cat": "donation", "img": "fun-tin-whistle-summer-camp.png", "mo": false, "split": [["g", 35], ["n", 30], ["b", 20], ["r", 15]], "desc": "A playful guide to the tin whistle."}, {"i": 4, "t": "Fun Tin Whistle Summer Camp (2)", "price": "$24.99", "cat": "donation", "img": "fun-tin-whistle-summer-camp2.png", "mo": false, "split": [["g", 40], ["n", 25], ["b", 20], ["r", 15]], "desc": "More tunes, more fun \u2014 part two."}, {"i": 5, "t": "Green Musical Hippo 1", "price": "$25.00", "cat": "donation", "img": "green-musical-hippo-1.png", "mo": false, "split": [["g", 40], ["n", 25], ["b", 20], ["r", 15]], "desc": "A recycled-tin hippo that hums."}, {"i": 6, "t": "Green Musical Hippo 2", "price": "$25.00", "cat": "donation", "img": "green-musical-hippo-2.png", "mo": false, "split": [["g", 50], ["n", 30], ["b", 20]], "desc": "The hippo returns, bigger and greener."}, {"i": 7, "t": "Iron Man Can Crusher 1", "price": "$25.00", "cat": "donation", "img": "IronManCanCrusher1.png", "mo": false, "split": [["r", 65], ["g", 35]], "desc": "A tin-can hero with a mission."}, {"i": 8, "t": "Iron Man Can Crusher 2", "price": "$25.00", "cat": "donation", "img": "iron-man-can-crusher-2.png", "mo": false, "split": [["r", 55], ["g", 45]], "desc": "The crusher's next adventure."}, {"i": 9, "t": "Minecraft 1", "price": "$25.00", "cat": "donation", "img": "minecraft-1.png", "mo": false, "split": [["n", 40], ["g", 35], ["b", 25]], "desc": "A blocky world, built by many hands."}, {"i": 10, "t": "Minecraft 2", "price": "$25.00", "cat": "donation", "img": "mnecraft-2.png", "mo": false, "split": [["n", 45], ["g", 30], ["b", 25]], "desc": "The build grows \u2014 a second world."}, {"i": 11, "t": "Recycling Sticker 1", "price": "$30.00", "cat": "donation", "img": "recycling-sticker-1.png", "mo": false, "split": [["n", 50], ["b", 50]], "desc": "Stick it, sort it, save it."}, {"i": 12, "t": "Recycling Sticker 2", "price": "$30.00", "cat": "donation", "img": "recycling-sticker-2.png", "mo": false, "split": [["n", 60], ["b", 40]], "desc": "Round two of the recycling stickers."}, {"i": 13, "t": "Recyclo-rex", "price": "$10.00", "cat": "donation", "img": "nayeonkohmarket.png", "mo": false, "split": [["n", 45], ["g", 30], ["r", 25]], "desc": "A dinosaur that eats only recyclables."}, {"i": 14, "t": "Teaching Kindergarteners", "price": "$50.00", "cat": "donation", "img": "teaching-kindergarteners.png", "mo": false, "split": [["g", 70], ["b", 30]], "desc": "A gentle guide for the youngest class."}, {"i": 15, "t": "Our Music Camp", "price": "$54.99", "cat": "pictures", "img": "OurMusicCamp.png", "mo": false, "split": [["g", 30], ["n", 30], ["b", 25], ["r", 15]], "desc": "A portrait of the camp that started it all."}, {"i": 16, "t": "The Ghastly Ride to Tamantrum", "price": "$1.25", "cat": "subscription", "img": "theghastlyridetotamantrum.png", "mo": true, "split": [["r", 40], ["g", 25], ["n", 20], ["b", 15]], "desc": "A haunting graphic-novel series, built in the open."}];
+const P={g:'var(--p-gold)',n:'var(--p-green)',b:'var(--p-blue)',r:'var(--p-red)'};
+const IN={g:'MS',n:'JU',b:'NK',r:'TM'};
+const META={
+  donation:{name:"Donation",sub:"Proceeds go to the cause each circle of authors has chosen."},
+  subscription:{name:"Subscription",sub:"Serialised works, delivered as they're written."},
+  pictures:{name:"Pictures",sub:"Illustration and print-ready artwork."},
+  bidding:{name:"Bidding",sub:"Works offered to the highest patron.",e:"No lots at auction right now. When a circle of authors opens a bid, it appears here first."},
+  ebooks:{name:"E-books",sub:"Books and long reads, jointly written.",e:"The shelf is bare for now. If you're finishing a manuscript on the platform, this is where it lands."},
+  music:{name:"Music",sub:"Tracks, stems and lesson audio.",e:"No music released yet. The first registered track will open this room."},
+  videos:{name:"Videos",sub:"Recorded lessons and films.",e:"Nothing screening yet. Finished films arrive here the day they're registered."}
+};
+const order=['donation','subscription','pictures','bidding','ebooks','music','videos'];
+const count=k=>W.filter(w=>w.cat===k).length;
+
+function card(w){
+  const art=`<div class="art"><span class="tag">${META[w.cat].name}</span><img loading="lazy" decoding="async" src="assets/images/hq/${w.img}" alt="${w.t}"><span class="peek">View work →</span></div>`;
+  const bars=w.split.map(([k,v])=>`<i style="width:${v}%;background:${P[k]}"></i>`).join('');
+  const faces=w.split.map(([k])=>`<span style="background:${P[k]}${k==='g'?';color:var(--char-deep)':''}">${IN[k]}</span>`).join('');
+  return `<a class="card click" href="work-detail-${w.i}.html">${art}<div class="card-b"><h4>${w.t}</h4>
+    <p class="desc">${w.desc}</p>
+    <div class="row"><span class="price">${w.price}${w.mo?'<small> /mo</small>':''}</span><span class="no">№ ${String(w.i+1).padStart(4,'0')}</span></div>
+    <div class="owners"><div class="split">${bars}</div><div class="faces">${faces}</div></div></div></a>`;
+}
+
+function renderCat(key){
+  if(!META[key]) key='donation';
+  const c=META[key], items=W.filter(w=>w.cat===key);
+  document.getElementById('cat-crumb').textContent=c.name;
+  document.getElementById('cat-title').textContent=c.name;
+  document.getElementById('cat-sub').textContent = items.length ? (items.length+' work'+(items.length>1?'s':'')+' · '+c.sub) : c.sub;
+  document.getElementById('cat-side').innerHTML='<h5>Categories</h5>'+
+    order.map(k=>`<a class="${k===key?'on':''}" onclick="renderCat('${k}')">${META[k].name} <em>${count(k)}</em></a>`).join('');
+  const body=document.getElementById('cat-body');
+  if(!items.length){
+    body.innerHTML=`<div class="empty">
+      <img class="mk" src="assets/images/favicon.png" alt="">
+      <h3>Nothing here yet</h3><p>${c.e||''}</p>
+      <div style="display:flex;gap:10px;justify-content:center">
+        <a class="btn btn-d" href="early-access.html">Release a work</a>
+        <a class="btn btn-o" onclick="renderCat('donation')">Browse donation works</a>
+      </div></div>`;
+  } else {
+    body.innerHTML='<div class="grid">'+items.map(card).join('')+'</div>';
+  }
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+const ddHtml=order.map(k=>`<a onclick="renderCat('${k}')">${META[k].name} <em>${count(k)}</em></a>`).join('');
+document.getElementById('dd').innerHTML=ddHtml;
+document.getElementById('mcats').innerHTML=ddHtml;
+const dd=document.getElementById('dd');
+document.getElementById('catbtn').onclick=e=>{e.stopPropagation();dd.classList.toggle('open')};
+document.addEventListener('click',()=>dd.classList.remove('open'));
+const burger=document.getElementById('burger'),mnav=document.getElementById('mnav');
+burger.onclick=e=>{e.stopPropagation();mnav.classList.toggle('open');burger.classList.toggle('open')};
+const _p=new URLSearchParams(location.search).get('cat');
+renderCat(META[_p]?_p:'donation');
+</script>
+<script>
+/* static preview: forms have no server, so explain instead of 404 */
+document.addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var f = ev.target, n = f.querySelector('.preview-note');
+  if(!n){
+    n = document.createElement('p');
+    n.className = 'preview-note';
+    n.style.cssText = 'margin:14px 0 0;padding:12px 14px;border-radius:10px;'+
+      'background:#E9F0FB;border:1px solid #CFE0F7;color:#2D55A5;'+
+      'font-size:13px;line-height:1.5';
+    n.textContent = 'This is a design preview — forms are not connected. '+
+      'On the live site this would submit normally.';
+    f.appendChild(n);
+  }
+  n.scrollIntoView({behavior:'smooth', block:'nearest'});
+}, true);
+</script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+/* ============================================================
+   responsive.css — responsive hardening layer.
+   Loaded LAST, after style.css / common.css / opustown-ui.css, so it
+   overrides without editing them. Frontend only: no markup, logic or
+   backend behaviour depends on anything in here.
+
+   Scope:
+     1. global overflow + box model guards
+     2. media, embeds and long-word safety
+     3. fluid replacements for hardcoded modal/popup widths
+     4. table overflow
+     5. forms and touch targets
+     6. fluid typography
+   ============================================================ */
+
+/* ---- 1. global guards -------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+/* stop any single element dragging the page sideways.
+   `clip` keeps position:sticky working (unlike `hidden`). */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* ---- 2. media + long words --------------------------------- */
+img, svg, video, canvas, iframe, embed, object {
+  max-width: 100%;
+}
+img, video { height: auto; }
+
+/* images that are given an explicit height keep their ratio */
+img[width][height] { height: auto; }
+
+/* unbroken strings (URLs, emails, IDs) must not push layout wide */
+p, li, td, th, dd, dt, h1, h2, h3, h4, h5, h6, .card-b, .pb, .hb {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* ---- 3. fluid modals + popups ------------------------------
+   These carried hardcoded widths (330px–1110px) that overflowed
+   small screens. min() keeps the intended size on desktop and
+   shrinks it to the viewport on phones.                        */
+.preview-dialog            { min-width: min(1110px, 100%) !important; width: min(1110px, 100%); }
+.custome-fullScreenCardModal { width: min(720px, 100%) !important; }
+.forgot-modal .modal-content { width: min(428px, calc(100vw - 2rem)) !important; }
+.upload-popup-box          { width: min(420px, calc(100vw - 2rem)) !important; }
+.purple-banner             { width: min(378px, 100%) !important; }
+.collaboration-note-popup  { width: min(340px, calc(100vw - 2rem)) !important; }
+.peer-request-box          { width: min(340px, calc(100vw - 2rem)) !important; }
+.peer-request-popup        { width: min(330px, calc(100vw - 2rem)) !important; }
+
+/* any modal: never taller than the screen, scroll instead of clipping.
+   dvh handles mobile browser chrome appearing/disappearing. */
+.modal-dialog {
+  max-width: min(100% - 1rem, var(--bs-modal-width, 500px));
+  margin-inline: auto;
+}
+.modal-body { max-height: 80dvh; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+
+/* ---- 4. tables ---------------------------------------------
+   5 pages render tables with no scroll wrapper. Making the table
+   itself scrollable avoids touching the markup on every page.  */
+@media (max-width: 767.98px) {
+  /* only tables that aren't already inside a scroll wrapper */
+  table:not(.no-responsive) {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  /* cells keep their line on one row so columns stay readable
+     while the table scrolls, but headings may still wrap */
+  table:not(.no-responsive) td { white-space: nowrap; }
+}
+/* a table already wrapped scrolls via its wrapper — leave it as a table */
+.tblwrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tblwrap > table { display: table; }
+
+/* ---- 5. forms + touch targets ------------------------------ */
+input, select, textarea, button { max-width: 100%; font-family: inherit; }
+textarea { resize: vertical; }
+
+/* iOS zooms the page when focusing a field smaller than 16px */
+@media (max-width: 767.98px) {
+  input, select, textarea { font-size: max(16px, 1rem); }
+}
+
+/* comfortable tap targets without changing desktop sizing */
+@media (hover: none) and (pointer: coarse) {
+  a.btn, button, .btn, .views button, .filter-card label, .tb {
+    min-height: 44px;
+  }
+  .views button { min-width: 44px; }
+}
+
+/* keep focus visible for keyboard users */
+:focus-visible { outline: 2px solid var(--accent, #3E6FC9); outline-offset: 2px; }
+
+/* ---- 6. fluid typography ----------------------------------
+   Scales smoothly between phone and desktop instead of stepping at
+   breakpoints. Each ceiling matches the existing scale exactly, so
+   desktop rendering is unchanged: h1 44px, h2 28px, h3 18px.
+   (.sub stays 14px and .page keeps its own padding — both are
+   already correct, so they are deliberately left alone.)        */
+.h1 { font-size: clamp(1.75rem, 1.15rem + 2.6vw, 2.75rem); line-height: 1.12; }
+.h2 { font-size: clamp(1.35rem, 1.05rem + 1.5vw, 1.75rem);  line-height: 1.2; }
+.h3 { font-size: clamp(1.05rem, 0.95rem + 0.6vw, 1.125rem); }
+
+/* ---- 7. grid safety ----------------------------------------
+   Deliberately NOT redefining grid-template-columns: each grid
+   already declares its own tracks (and .dash-grid / .wk-grid are
+   main+sidebar layouts, not card grids). The real fix for "grid
+   overflows on mobile" is letting children shrink below their
+   intrinsic width — that's min-width:0, nothing more.          */
+.grid > *, .prods > *, .cats > *, .qf > *, .houses > *,
+.dash-grid > *, .wk-grid > *, .detail > *, .shop-body > *, .contact > *,
+.kpis > *, .feed-timeline > * {
+  min-width: 0;
+}
+
+/* the same shrink guard for flex rows */
+.row > *, .top-right > *, .prod-bar > * { min-width: 0; }
+
+/* On the narrowest phones a 220px+ track can still exceed the
+   viewport once padding is counted, so card grids go single-column.
+   Scoped to card grids only — never the two-column page layouts. */
+@media (max-width: 400px) {
+  .grid, .prods, .cats, .qf, .houses { grid-template-columns: 1fr; }
+}
+
+/* ---- 8. consent / terms line -------------------------------
+   The inline links were wrapping onto their own lines, leaving a
+   stray full stop stranded. Align the box to the first line and
+   keep each link's words together.                              */
+.terms {
+  display: flex;
+  align-items: flex-start;
+  gap: .6rem;
+  line-height: 1.5;
+}
+.terms input[type="checkbox"] {
+  flex: 0 0 auto;
+  margin-top: .15em;   /* optical alignment with the first text line */
+}
+.terms a { white-space: nowrap; }

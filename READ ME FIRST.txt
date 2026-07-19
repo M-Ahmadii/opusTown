@@ -1,0 +1,30 @@
+OPUS TOWN - website preview
+===========================
+
+HOW TO OPEN
+  Double-click  index.html
+  It opens in your web browser. Nothing to install. Works offline.
+
+WHAT TO LOOK AT
+  Top menu:  Home, Collaborate, All works, E-Market, Preview, About,
+             Activity, Contact
+  The blue MARKETPLACE badge next to the logo opens the Market Place -
+  quick filters, categories, recent products and the five shops.
+
+THE SHOPS
+  Each house has its own page showing only its own works:
+    Minseo's e-market, Juha's e-market, Nayeon Koh Market,
+    TMG Creation, TMG
+  Each has a category filter and a grid/list toggle.
+
+PRODUCT PAGES
+  Click any product for its gallery, price, licence terms and the
+  joint-copyright split between its authors.
+
+THE BOOK PREVIEW
+  Preview page > "The Ghastly Ride to Tamantrum - Part I" opens the
+  full 6-page PDF in the page.
+
+PLEASE NOTE
+  This is a visual preview of the design, so forms, sign-in and
+  checkout are for layout only. The working version runs on a server.

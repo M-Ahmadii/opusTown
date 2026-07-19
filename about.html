@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opus Town — About</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+<meta name="description" content="Opus Town — create together, own together, sell together.">
+<meta name="theme-color" content="#3E6FC9">
+<meta name="author" content="Opus Town">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Opus Town">
+<meta property="og:title" content="Opus Town — Create together. Own together. Sell together.">
+<meta property="og:description" content="Opus Town — create together, own together, sell together.">
+<meta property="og:image" content="assets/images/hq/theghastlyridetotamantrum.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Opus Town">
+<meta name="twitter:description" content="Opus Town — create together, own together, sell together.">
+<meta name="twitter:image" content="assets/images/hq/theghastlyridetotamantrum.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/opustown-ui.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+  <style>
+    .own-bar{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px;box-shadow:var(--sh);margin-top:8px}
+    .own-track{height:12px;border-radius:99px;background:var(--char-tint);overflow:hidden;margin:16px 0 10px}
+    .own-track i{display:block;height:100%;width:62%;border-radius:99px;background:linear-gradient(90deg,var(--p-gold),var(--p-green),var(--p-blue))}
+    .own-scale{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--mut)}
+    .flow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .flow .step .arw{position:absolute;top:24px;right:-14px;color:#C4C6CB;font-size:18px;z-index:1}
+    .flow .step{position:relative}
+    @media(max-width:960px){.flow{grid-template-columns:1fr}.flow .step .arw{display:none}}
+  </style>
+</head>
+<body>
+
+<header class="top">
+  <span class="mark">
+    <a class="mark-logo" href="marketplace.html"><img fetchpriority="high" decoding="async" class="pin-img" src="assets/images/favicon.png" alt="Opus Town"><b>Opus Town</b></a>
+    <a class="chip" href="market-place.html" title="Go to the Market Place">Marketplace</a>
+  </span>
+  <nav>
+    <button id="catbtn">Browse <span style="font-size:9px">▾</span><span class="dd" id="dd"></span></button>
+    <a href="marketplace.html">Home</a>
+    <a href="collaborate.html">Collaborate</a>
+    <a href="all-works.html">All works</a>
+    <a href="emarket.html">E-Market</a>
+    <a href="preview.html">Preview</a>
+    <a class="here" href="about.html">About</a>
+    <a href="feed.html">Activity</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="top-right">
+    <form class="search" action="all-works.html" method="get" role="search">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#9B9FA8" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input name="q" value="" placeholder="Search works or houses" aria-label="Search works">
+    </form>
+    <a class="ghost" href="login-ui.html">Sign in</a>
+    <a class="cta" href="early-access.html">Collaboration platform</a>
+    <button class="burger" id="burger" aria-label="Open menu"><i></i><i></i><i></i></button>
+    <a class="cart" href="cart.html">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3A404B" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h2.6l2.3 12h11.4l2-8H6"/></svg>
+      <b>0</b>
+    </a>
+  </div>
+</header>
+
+<div class="mnav" id="mnav">
+  <form class="msearch" action="all-works.html" method="get" role="search">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#9B9FA8" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input name="q" value="" placeholder="Search works or houses" aria-label="Search works">
+  </form>
+  <a href="marketplace.html">Home</a><a href="collaborate.html">Collaborate</a><a href="all-works.html">All works</a><a href="market-place.html">Market Place</a><a href="emarket.html">E-Market</a><a href="preview.html">Preview</a><a href="about.html">About</a><a href="feed.html">Activity</a><a href="contact.html">Contact</a>
+  <h5>Categories</h5>
+  <div class="mcats" id="mcats"></div>
+  <div class="macts">
+    <a class="btn btn-o" href="login-ui.html">Sign in</a>
+    <a class="btn btn-g" href="early-access.html">Collaboration platform</a>
+  </div>
+</div>
+
+<div class="page">
+  <div class="crumbs"><a href="marketplace.html">Home</a><i>/</i><b>About</b></div>
+
+  <!-- intro -->
+  <div style="max-width:640px">
+    <span class="eyebrow g">What is Opus Town</span>
+    <h1 class="h1" style="margin-top:14px">One work. Many hands.<br>Everyone on the record.</h1>
+    <span class="brandline"><i></i><i></i><i></i><i></i></span>
+    <p class="sub" style="font-size:16px;margin-top:18px">Opus Town is the first place where a creative work is <b style="color:var(--char-deep)">made, credited and sold by everyone who touched it</b>. Instead of one owner, a work carries a living record of every author — and every sale pays them all, automatically.</p>
+  </div>
+
+  <!-- the flow -->
+  <div class="sec reveal">
+    <div class="sec-head"><div><span class="eyebrow">The dual process</span><div class="h2" style="margin-top:8px">Request → Participate → Adopt</div>
+      <p class="sub">Three simple moves take a work from an idea to a finished, jointly-owned piece.</p></div></div>
+    <div class="flow">
+      <div class="step"><span class="n">01 · Request</span><h4>Someone opens a board</h4><p>A captain starts a work and posts what it still needs — a character, a chapter, a track, a missing skill. The ask is public.</p><span class="arw">→</span></div>
+      <div class="step"><span class="n">02 · Participate</span><h4>The town pitches in</h4><p>Contributors add their part on the collaboration board. Every edit is logged, time-stamped and attributed as it happens.</p><span class="arw">→</span></div>
+      <div class="step"><span class="n">03 · Adopt</span><h4>The work is adopted</h4><p>The captain adopts the finished contributions. Credits settle, the authorship record is sealed, and the work is ready to sell.</p></div>
+    </div>
+  </div>
+
+  <!-- credits = ownership -->
+  <div class="sec reveal">
+    <div class="sec-head"><div><span class="eyebrow">The credit system</span><div class="h2" style="margin-top:8px">Credits become ownership</div>
+      <p class="sub">As you contribute, you earn credits on the work. They're not points — they're your share of it.</p></div></div>
+    <div class="own-bar">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px">
+        <b style="font-family:var(--display);font-size:18px">Your stake on this work</b>
+        <span class="mono">7,480 / 12,000 credits</span>
+      </div>
+      <div class="own-track"><i></i></div>
+      <div class="own-scale"><span>0 — just joined</span><span>12,000 — full ownership</span></div>
+      <p class="sub" style="margin-top:14px"><b style="color:var(--char-deep)">Reaching 12,000 credits means you hold a full ownership stake</b> — a permanent, legal share of the work and its future income. Everyone starts at zero and builds up together; the ledger is transparent to all authors.</p>
+    </div>
+  </div>
+
+  <!-- why copyright sharing -->
+  <div class="sec reveal">
+    <div class="sec-head"><div><span class="eyebrow">Why it matters</span><div class="h2" style="margin-top:8px">Sharing credit, not giving it away</div></div></div>
+    <div class="steps">
+      <div class="step"><span class="n" style="background:var(--accent-tint)">◈</span><h4>Your name stays on it</h4><p>Big Tech made sharing easy by making authorship disappear. Here, contributing never means losing your claim — it records it.</p></div>
+      <div class="step"><span class="n" style="background:var(--accent-tint)">◈</span><h4>Paid for what you made</h4><p>When a work sells, revenue splits along the credit ledger. No invoicing, no chasing — your share just arrives.</p></div>
+      <div class="step"><span class="n" style="background:var(--accent-tint)">◈</span><h4>Protected by default</h4><p>Copyright protects a work the moment it's fixed in tangible form. Opus Town simply keeps that protection shared and visible.</p></div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="sec">
+    <div class="band">
+      <div><h3>Ready to make something together?</h3><p>Browse the works other people are building, or open a board of your own.</p></div>
+      <div class="r" style="display:flex;gap:10px"><a class="btn btn-g" href="early-access.html">Start on the platform</a><a class="btn btn-ol" href="marketplace.html">Browse the marketplace</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="footwrap">
+  <footer class="foot">
+    <div><span class="mark">
+      <a class="mark-logo" href="marketplace.html"><img fetchpriority="high" decoding="async" class="pin-img" src="assets/images/favicon.png" alt="Opus Town"><b>Opus Town</b></a>
+      <a class="chip" href="market-place.html" title="Go to the Market Place">Marketplace</a>
+    </span>
+      <p style="margin-top:14px">A marketplace for works with more than one author.<br>Hayward, California.</p></div>
+    <div><h6>Marketplace</h6><a href="marketplace.html">Home</a><a href="all-works.html">All works</a><a href="emarket.html">E-Market</a><a href="category.html?cat=donation">Categories</a><a href="preview.html">Free previews</a><a href="cart.html">Shopping cart</a></div>
+    <div><h6>Collaborate</h6><a href="collaborate.html">Collaboration board</a><a href="feed.html">Activity</a><a href="about.html">How it works</a><a href="early-access.html">Request access</a></div>
+    <div><h6>Account</h6><a href="login-ui.html">Login</a><a href="org-signup.html">Register</a><a href="vendor-login.html">Vendor login</a><a href="vendor-dashboard.html">Vendor dashboard</a><a href="contact.html">Contact us</a></div>
+    <div><h6>Newsletter</h6><p>Discover. Buy. Create. One letter a week — new works and new houses, nothing else.</p>
+      <div class="sub-in"><input placeholder="Your email address"><button onclick="if(this.previousElementSibling.value){this.textContent='Subscribed ✓';this.previousElementSibling.disabled=true}return false">Sign up</button></div></div>
+  </footer>
+  <div class="rule">
+    <span class="lg">© Opustown  · All rights reserved<a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="faq.html">FAQ</a></span>
+    <span>Visa · Mastercard · PayPal · Amex · Maestro</span>
+    <span class="social">
+      <a href="#" aria-label="Opus Town on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.5 8.6L23 22h-6.8l-5-6.6L5.4 22H2.3l8-9.2L1.4 2h7l4.4 5.9L18.9 2Zm-1.2 18h1.9L7.1 3.9H5.1L17.7 20Z"/></svg></a>
+      <a href="#" aria-label="Opus Town on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="Opus Town on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 22v-8h2.6l.4-3H13V9.1c0-.9.3-1.5 1.6-1.5H16V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.1V11H7v3h2.5v8H13Z"/></svg></a>
+    </span>
+  </div>
+</div>
+
+<script>
+/* shared scroll-reveal — fades in any .reveal element as it enters the viewport */
+(function(){
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.1,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal:not(.in)').forEach(function(el){io.observe(el);});
+  /* fail-safe: never leave content invisible if the observer never fires */
+  setTimeout(function(){document.querySelectorAll('.reveal:not(.in)').forEach(function(el){
+    if(el.getBoundingClientRect().top < window.innerHeight*2.5) el.classList.add('in');});},1200);
+  window.addEventListener('load',function(){setTimeout(function(){
+    document.querySelectorAll('.reveal:not(.in)').forEach(function(el){el.classList.add('in');});},3000);});
+})();
+</script>
+
+<script>
+const CATS={donation:['Donation',15],subscription:['Subscription',1],pictures:['Pictures',1],bidding:['Bidding',0],ebooks:['E-books',0],music:['Music',0],videos:['Videos',0]};
+const ddHtml=Object.entries(CATS).map(([k,[n,c]])=>`<a href="category.html?cat=${k}">${n} <em>${c}</em></a>`).join('');
+document.getElementById('dd').innerHTML=ddHtml;document.getElementById('mcats').innerHTML=ddHtml;
+const dd=document.getElementById('dd');
+document.getElementById('catbtn').onclick=e=>{e.stopPropagation();dd.classList.toggle('open')};
+document.addEventListener('click',()=>dd.classList.remove('open'));
+const burger=document.getElementById('burger'),mnav=document.getElementById('mnav');
+burger.onclick=e=>{e.stopPropagation();mnav.classList.toggle('open');burger.classList.toggle('open')};
+</script>
+<script>
+/* static preview: forms have no server, so explain instead of 404 */
+document.addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var f = ev.target, n = f.querySelector('.preview-note');
+  if(!n){
+    n = document.createElement('p');
+    n.className = 'preview-note';
+    n.style.cssText = 'margin:14px 0 0;padding:12px 14px;border-radius:10px;'+
+      'background:#E9F0FB;border:1px solid #CFE0F7;color:#2D55A5;'+
+      'font-size:13px;line-height:1.5';
+    n.textContent = 'This is a design preview — forms are not connected. '+
+      'On the live site this would submit normally.';
+    f.appendChild(n);
+  }
+  n.scrollIntoView({behavior:'smooth', block:'nearest'});
+}, true);
+</script>
+</body>
+</html>
